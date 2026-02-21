@@ -1,0 +1,98 @@
+# ============================================
+# Python bytecode and cache directories
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ============================================
+# Virtual environments
+# ============================================
+venv/
+env/
+.venv/
+.conda/
+.env/
+
+
+# ============================================
+# Dataset and generated data
+# (raw and processed datasets should NOT be versioned)
+# ============================================
+data/raw/
+data/processed/
+data/tmp/
+data/cache/
+datasets/
+*.npy
+*.npz
+
+
+# ============================================
+# Audio files (temporary uploads / large artifacts)
+# If you keep small sample audio in repo, store them in a dedicated folder
+# and remove or narrow these patterns as needed.
+# ============================================
+*.wav
+*.mp3
+*.mp4
+*.flac
+
+
+# ============================================
+# Model artifacts
+# Comment out 'models/*.pkl' if you decide to commit model files
+# ============================================
+models/*.pkl
+models/*.joblib
+
+
+# ============================================
+# Streamlit configuration and secrets
+# ============================================
+.streamlit/
+.streamlit/secrets.toml
+
+
+# ============================================
+# Logs and temporary files
+# ============================================
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+*.pid
+
+
+# ============================================
+# Jupyter / notebooks (if used)
+# ============================================
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ============================================
+# IDE and editor settings (common ones)
+# ============================================
+.vscode/
+.idea/
+*.code-workspace
+
+
+# ============================================
+# OS-specific files
+# ============================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ============================================
+# Docker artifacts
+# ============================================
+*.tar
+docker-compose.override.yml
+.dockerignore.local
+
